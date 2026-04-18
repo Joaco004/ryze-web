@@ -1,0 +1,177 @@
+.pricing {
+  background: var(--bg-dark);
+  position: relative;
+}
+
+.pricing::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 30%, rgba(123, 47, 255, 0.08) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* Grid de planes */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Animación de entrada */
+.grid .card {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.gridVisible .card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Card base */
+.card {
+  position: relative;
+  padding: 2.5rem 2rem;
+  background: var(--bg-card);
+  border-radius: 20px;
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Card popular destacada */
+.popular {
+  background: linear-gradient(160deg, #0D0820, #120A2A);
+  border: 1px solid rgba(123, 47, 255, 0.6);
+  box-shadow: 0 0 40px rgba(123, 47, 255, 0.2);
+  transform: scale(1.04);
+}
+
+.popular:hover {
+  transform: scale(1.04) translateY(-4px);
+  box-shadow: 0 16px 60px rgba(123, 47, 255, 0.35);
+}
+
+/* Badge "Más popular" */
+.badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #2109C2, #7B2FFF);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 1rem;
+  border-radius: 50px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.planName {
+  font-size: 1.6rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #2109C2, #7B2FFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.planTagline {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Lista de features */
+.featureList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.checkIcon {
+  color: var(--accent);
+  flex-shrink: 0;
+  font-size: 0.8rem;
+}
+
+/* Botones */
+.btnPrimary {
+  display: block;
+  text-align: center;
+  padding: 0.9rem 1.5rem;
+  background: linear-gradient(135deg, #2109C2, #7B2FFF);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 50px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 20px rgba(33, 9, 194, 0.4);
+}
+
+.btnPrimary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(123, 47, 255, 0.5);
+}
+
+.btnOutline {
+  display: block;
+  text-align: center;
+  padding: 0.9rem 1.5rem;
+  background: transparent;
+  color: var(--text-light);
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 50px;
+  border: 2px solid rgba(123, 47, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btnOutline:hover {
+  background: linear-gradient(135deg, #2109C2, #7B2FFF);
+  border-color: transparent;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  .popular {
+    transform: scale(1);
+    order: -1;
+  }
+
+  .popular:hover {
+    transform: translateY(-4px);
+  }
+}
