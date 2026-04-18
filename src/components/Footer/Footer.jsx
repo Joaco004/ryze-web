@@ -2,7 +2,7 @@ import { Link } from "react-scroll";
 import { FaInstagram, FaTiktok, FaLinkedin } from "react-icons/fa";
 import styles from "./Footer.module.css";
 // Reemplazar logo.png con el archivo real del logo
-import logoImg from "../../assets/logo.png";
+import logoImg from "../../assets/logo-ryze.png";
 
 const navLinks = [
   { label: "Inicio", to: "hero" },
@@ -26,7 +26,7 @@ const Footer = () => {
       <div className={`${styles.container} container`}>
         {/* Logo y descripción */}
         <div className={styles.brand}>
-          <img src={logoImg} alt="Ryze Agency" style={{ height: "36px" }} />
+          <img src={logoImg} alt="Ryze Agency" style={{ height: "140px", width: "auto", maxWidth: "500px", objectFit: "contain", objectPosition: "left center" }} />
           <p className={styles.tagline}>
             Hacemos crecer tu marca en el mundo digital.
           </p>

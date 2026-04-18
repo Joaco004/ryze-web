@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link } from "react-scroll";
 import styles from "./Navbar.module.css";
 // Reemplazar logo.png con el archivo real del logo
-import logoImg from "../../assets/logo-ryze.jpeg";
+import ryzel from '../../assets/logo-ryze-2.png';
 
 const navLinks = [
   { label: "Inicio", to: "hero" },
@@ -31,7 +31,7 @@ const Navbar = () => {
       <div className={styles.container}>
         {/* Logo */}
         <Link to="hero" smooth duration={500} className={styles.logo}>
-          <img src={logoImg} alt="Ryze Agency" style={{ height: "40px" }} />
+          <img src={ryzel} alt="Ryze Agency" style={{ height: "52px", width: "auto" }} />
         </Link>
 
         {/* Links de navegación - desktop */}
