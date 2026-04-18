@@ -3,28 +3,25 @@ import styles from "./Testimonials.module.css";
 
 const testimonials = [
   {
-    initials: "ML",
-    name: "Martina López",
-    role: "Dueña de tienda de ropa",
-    company: "Vestire Boutique",
-    text: "Desde que empezamos con Ryze, nuestras ventas online crecieron un 200%. El equipo entiende exactamente qué necesita mi marca y siempre están un paso adelante.",
-    color: "#7B2FFF",
-  },
-  {
-    initials: "SA",
-    name: "Santiago Álvarez",
-    role: "CEO",
-    company: "FitZone Gym",
-    text: "Nuestra comunidad en redes pasó de 800 a 12.000 seguidores en 4 meses. Los contenidos que crean son increíbles y el engagement es real. 100% recomendados.",
+    initials: "JP",
+    name: "Juan Pablo Garinei",
+    company: "OneBroker",
+    text: "Arrancamos hace apenas dos semanas y los resultados ya son visibles. El Instagram nuevo está traccionando solo, tuve más de 20 consultas en los primeros días. No esperaba resultados tan rápidos.",
     color: "#2109C2",
   },
   {
-    initials: "VR",
-    name: "Valentina Rodríguez",
-    role: "Fundadora",
-    company: "Green Eats",
-    text: "Profesionalismo total. Nos ayudaron a construir una identidad de marca sólida desde cero. Hoy nuestros clientes nos reconocen apenas ven el contenido.",
-    color: "#00B4CC",
+    initials: "TV",
+    name: "Tomás Vázquez",
+    company: "TRPhone",
+    text: "Desde que trabajamos con Ryze, nuestra presencia en redes cambió completamente. El contenido es constante, prolijo y genera interacción real. Se nota que entienden la marca.",
+    color: "#7B2FFF",
+  },
+  {
+    initials: "JG",
+    name: "Joaquín Garinei",
+    company: "Jaypee",
+    text: "El engagement en nuestro Instagram creció un montón desde que empezamos. Cada semana hay contenido nuevo, bien producido y con identidad. Muy conforme con el trabajo.",
+    color: "#2109C2",
   },
 ];
 
@@ -72,9 +69,7 @@ const Testimonials = () => {
                 </div>
                 <div className={styles.authorInfo}>
                   <span className={styles.name}>{t.name}</span>
-                  <span className={styles.role}>
-                    {t.role} — {t.company}
-                  </span>
+                  <span className={styles.role}>{t.company}</span>
                 </div>
               </div>
             </div>

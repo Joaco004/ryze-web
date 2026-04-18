@@ -53,6 +53,18 @@
   font-style: italic;
 }
 
+.slogan {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #2109C2, #7B2FFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 2rem 0 1.5rem;
+}
+
 /* Cards de estadísticas */
 .stats {
   display: grid;

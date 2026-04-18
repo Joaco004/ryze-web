@@ -7,6 +7,7 @@ const plans = [
   {
     name: "Basic",
     tagline: "Ideal para empezar",
+    price: "$45.000 / mes",
     features: [
       "1 red social",
       "8 posts por mes",
@@ -20,13 +21,16 @@ const plans = [
   {
     name: "Pro",
     tagline: "El más elegido",
+    price: "$65.000 / mes",
     features: [
       "2 redes sociales",
       "16 posts por mes",
-      "Diseño + copywriting",
+      "Diseño gráfico",
+      "Guiones para contenido",
+      "Edición de video",
       "Reportes semanales",
       "Estrategia de contenido",
-      "Soporte prioritario",
+      "Soporte por WhatsApp",
     ],
     popular: true,
     whatsappText: "Hola, me interesa el plan Pro de Ryze Agency",
@@ -34,10 +38,13 @@ const plans = [
   {
     name: "Premium",
     tagline: "Crecimiento total",
+    price: "$150.000 / mes",
     features: [
       "Redes ilimitadas",
       "Contenido diario",
-      "Diseño + video + copy",
+      "Diseño gráfico",
+      "Guiones para contenido",
+      "Edición de video",
       "Estrategia de marca",
       "Reportes en tiempo real",
       "Soporte 24/7",
@@ -84,6 +91,8 @@ const Pricing = () => {
                 <h3 className={styles.planName}>{plan.name}</h3>
                 <p className={styles.planTagline}>{plan.tagline}</p>
               </div>
+
+              <p className={styles.planPrice}>{plan.price}</p>
 
               <ul className={styles.featureList}>
                 {plan.features.map((feat) => (

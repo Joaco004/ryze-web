@@ -98,6 +98,16 @@
   color: var(--text-muted);
 }
 
+.planPrice {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #00F5FF, #7B2FFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
 /* Lista de features */
 .featureList {
   list-style: none;

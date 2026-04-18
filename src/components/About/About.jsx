@@ -24,19 +24,14 @@ const About = () => {
           </h2>
 
           <p className={styles.text}>
-            En <strong>Ryze Agency</strong> somos un equipo creativo y apasionado por el
-            marketing digital. Combinamos estrategia, diseño y tecnología para llevar
-            tu marca al siguiente nivel.
+            Agencia de marketing digital especializada en hacer crecer marcas a través
+            de estrategias, contenido y resultados reales.
           </p>
+
+          <h3 className={styles.slogan}>CRECE CON NOSOTROS</h3>
 
           <p className={styles.highlight}>
             "No solo gestionamos tus redes, construimos tu presencia digital."
-          </p>
-
-          <p className={styles.text}>
-            Trabajamos de cerca con cada cliente para entender su negocio, su
-            audiencia y sus objetivos. Cada decisión está respaldada por datos reales
-            y una visión clara de crecimiento.
           </p>
         </div>
 
